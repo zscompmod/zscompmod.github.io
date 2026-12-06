@@ -1,12 +1,13 @@
 @font-face {
-  font-family: "ZS Classic";
-  src: url("../fonts/zsclassic_fixed.ttf") format("truetype");
+  font-family: "Louis Cypher";
+  src: url("../fonts/zsclassic_cypher.ttf") format("truetype");
   font-display: swap;
 }
 
 :root {
   --bg:      #050609;
   --text:    #ECEEF3;
+  --text-muted: #9096A2;
   --gunnery: #69AAEB;
   --melee:   #E15A5A;
   --panel:   #0D1117;
@@ -24,7 +25,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "ZS Classic", "Segoe UI", system-ui, sans-serif;
+  font-family: "Louis Cypher", "Segoe UI", system-ui, sans-serif;
   font-synthesis: none;
 }
 
@@ -35,6 +36,23 @@ button, input, select, textarea {
 main {
   padding: 64px 24px 24px;
   text-align: center;
+}
+
+main.loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.loading-note {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 56px;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 16px;
 }
 
 h1 {
