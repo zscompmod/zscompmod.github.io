@@ -1,0 +1,142 @@
+@font-face {
+  font-family: "ZS Classic";
+  src: url("../fonts/zsclassic_fixed.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --bg:      #050609;
+  --text:    #ECEEF3;
+  --gunnery: #69AAEB;
+  --melee:   #E15A5A;
+  --panel:   #0D1117;
+  --border:  #21252C;
+  --card:    #141920;
+  --card-hover:   #1F232C;
+  --border-hover: #373B44;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "ZS Classic", "Segoe UI", system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+main {
+  padding: 64px 24px 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 52px);
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+h1 span { display: block; }
+
+h1 span:nth-child(1) { font-size: 1em; }
+h1 span:nth-child(2) { font-size: .8em; }
+h1 span:nth-child(3) { font-size: .6em; }
+
+.site-title {
+  display: inline-block;
+  font-size: 24px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.back-row {
+  max-width: 900px;
+  margin: 32px auto 8px;
+  text-align: left;
+}
+
+.nw-button {
+  display: inline-block;
+  padding: 8px 18px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 16px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.nw-button:hover {
+  background: var(--card-hover);
+  border-color: var(--border-hover);
+}
+
+.nw-button:active {
+  background: var(--card);
+}
+
+.nw-button.bright {
+  background: var(--card);
+}
+
+.nw-button.bright:hover {
+  background: var(--card-hover);
+}
+
+.nw-button.bright:active {
+  background: var(--card);
+}
+
+.back-row + .box {
+  margin-top: 0;
+}
+
+.gunnery { color: var(--gunnery); }
+.melee   { color: var(--melee); }
+
+.box {
+  max-width: 900px;
+  min-height: 300px;
+  margin: 40px auto 0;
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.box p {
+  margin: 0 0 1em;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.box p:last-child {
+  margin-bottom: 0;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 96px;
+  padding: 20px;
+  font-size: 24px;
+}
