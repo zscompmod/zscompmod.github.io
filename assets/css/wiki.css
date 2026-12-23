@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Louis Cypher";
-  src: url("../fonts/zsclassic_cypher.ttf") format("truetype");
+  font-family: "Remington Noiseless";
+  src: url("../fonts/zsclassic_remington.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -10,6 +10,7 @@
   --text-muted: #9096A2;
   --gunnery: #69AAEB;
   --melee:   #E15A5A;
+  --necro:   #D3FA56;
   --panel:   #0D1117;
   --border:  #21252C;
   --card:    #141920;
@@ -25,7 +26,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Louis Cypher", "Segoe UI", system-ui, sans-serif;
+  font-family: "Remington Noiseless", "Segoe UI", system-ui, sans-serif;
   font-synthesis: none;
 }
 
@@ -122,6 +123,7 @@ h1 span:nth-child(3) { font-size: .6em; }
 
 .gunnery { color: var(--gunnery); }
 .melee   { color: var(--melee); }
+.necro   { color: var(--necro); }
 
 .box {
   max-width: 900px;
@@ -157,4 +159,49 @@ h1 span:nth-child(3) { font-size: .6em; }
   min-height: 96px;
   padding: 20px;
   font-size: 24px;
+}
+
+.necropolis {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-shadow: 0 2px 6px #000;
+}
+
+.necropolis main.loading {
+  align-items: start;
+  padding-top: 88px;
+}
+
+.necropolis h1,
+.tips {
+  padding: 16px 32px;
+  background: rgba(0, 0, 0, .5);
+  border-radius: 8px;
+}
+
+.tips {
+  position: fixed;
+  left: 50%;
+  bottom: 88px;
+  width: max-content;
+  max-width: min(900px, calc(100% - 48px));
+  transform: translateX(-50%);
+}
+
+.tips h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.tips p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.necropolis h1 .necro {
+  font-size: 1.15em;
+  font-weight: bold;
+  font-synthesis: weight;
 }
