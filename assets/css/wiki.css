@@ -10,7 +10,6 @@
   --text-muted: #9096A2;
   --gunnery: #69AAEB;
   --melee:   #E15A5A;
-  --necro:   #D3FA56;
   --panel:   #0D1117;
   --border:  #21252C;
   --card:    #141920;
@@ -123,7 +122,6 @@ h1 span:nth-child(3) { font-size: .6em; }
 
 .gunnery { color: var(--gunnery); }
 .melee   { color: var(--melee); }
-.necro   { color: var(--necro); }
 
 .box {
   max-width: 900px;
@@ -234,18 +232,6 @@ h1 span:nth-child(3) { font-size: .6em; }
   border-radius: calc(6 * var(--unit));
   font-size: calc(16 * var(--unit));
   overflow-wrap: anywhere;
-}
-
-.credit {
-  position: fixed;
-  left: calc(16 * var(--unit));
-  bottom: calc(16 * var(--unit));
-  margin: 0;
-  padding: calc(8 * var(--unit)) calc(14 * var(--unit));
-  background: rgba(0, 0, 0, .5);
-  border-radius: calc(8 * var(--unit));
-  color: #FFA500;
-  font-size: calc(14 * var(--unit));
 }
 
 .loading-screen h1 span:first-child {
