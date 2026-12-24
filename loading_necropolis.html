@@ -6,16 +6,21 @@
   <title>Loading</title>
   <link rel="stylesheet" href="assets/css/wiki.css">
 </head>
-<body class="necropolis">
+<body class="loading-screen">
   <main class="loading">
     <h1>
       <span class="necro">NECROPOLIS</span>
       <span>ZOMBIE SURVIVAL</span>
     </h1>
+    <div class="map">
+      <img id="map-icon" alt="" hidden>
+      <p id="map-name">Loading map...</p>
+    </div>
     <div class="tips">
       <h2 class="gunnery">TIPS</h2>
       <p id="tip"></p>
     </div>
+    <p class="credit">Loading screen by Nevermore</p>
   </main>
   <script>
     var TIPS = [
@@ -33,59 +38,10 @@
       "Elements are powerful trinkets that have special abilities.",
       "Check out the 'Help' section if you are stuck with gameplay mechanics."
     ];
-    var TIP_SECONDS = 8;
     var BACKGROUNDS = "assets/backgrounds/necropolis/loadingscreens/";
-
-    var currentTip = -1;
-
-    function showRandomTip() {
-      var next = Math.floor(Math.random() * TIPS.length);
-      if (TIPS.length > 1 && next === currentTip) {
-        next = (next + 1 + Math.floor(Math.random() * (TIPS.length - 1))) % TIPS.length;
-      }
-      currentTip = next;
-      document.getElementById("tip").textContent = TIPS[next];
-    }
-
-    function backgroundExists(number, callback) {
-      if (location.protocol === "file:") {
-        var image = new Image();
-        image.onload = function () { callback(true); };
-        image.onerror = function () { callback(false); };
-        image.src = BACKGROUNDS + number + ".png";
-        return;
-      }
-      var request = new XMLHttpRequest();
-      request.open("HEAD", BACKGROUNDS + number + ".png");
-      request.onload = function () { callback(request.status === 200); };
-      request.onerror = function () { callback(false); };
-      request.send();
-    }
-
-    function countBackgrounds(found, missing, callback) {
-      if (missing !== null && missing - found <= 1) {
-        callback(found);
-        return;
-      }
-      var number = missing === null ? Math.max(1, found * 2) : Math.floor((found + missing) / 2);
-      backgroundExists(number, function (exists) {
-        if (exists) {
-          countBackgrounds(number, missing, callback);
-        } else {
-          countBackgrounds(found, number, callback);
-        }
-      });
-    }
-
-    showRandomTip();
-    setInterval(showRandomTip, TIP_SECONDS * 1000);
-
-    countBackgrounds(0, null, function (count) {
-      if (count > 0) {
-        var number = 1 + Math.floor(Math.random() * count);
-        document.body.style.backgroundImage = "url('" + BACKGROUNDS + number + ".png')";
-      }
-    });
+    var BACKGROUND_TYPE = ".png";
+    var MAP_ICONS = "assets/backgrounds/nevermore/mapicons/";
   </script>
+  <script src="assets/js/loading.js"></script>
 </body>
 </html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading</title>
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body class="loading-screen">
+  <main class="loading">
+    <h1>
+      <span class="melee">Nevermore</span>
+      <span>Zombie Survival</span>
+    </h1>
+    <div class="map">
+      <img id="map-icon" alt="" hidden>
+      <p id="map-name">Loading map...</p>
+    </div>
+    <div class="tips">
+      <h2 class="gunnery">TIPS</h2>
+      <p id="tip"></p>
+    </div>
+  </main>
+  <script>
+    var TIPS = [
+      "Trait Points are earned every level and boost stats by a small amount.",
+      "Skill Points are only gained from remort levels.",
+      "Skills do not have any debuffs.",
+      "Remorting increases your max level by 1.",
+      "Remorting adds a permanent +2% experience multiplier.",
+      "'Weekend XP Boost' is a good time to farm experience.",
+      "Zombine grenades deal triple damage to barricades.",
+      "Zombine grenades instantly explode when their carrier dies.",
+      "Go to 'F1 -> Stats' to view your all-time stats and compete in leaderboards.",
+      "Go to 'F1 -> User Log' to view your moderation records and account status.",
+      "The Skeletal Knight has damage resistance against ranged and melee weaponry.",
+      "Barricaders earn bonus points whenever their barricade is damaged by the undead.",
+      "Barricading bonus points are paid equally to all nail owners of said prop.",
+      "Click on player cards in the scoreboard to open the player context menu.",
+      "Setting prop rotation snap angle to 45 is highly recommended for barricading.",
+      "Eradicators and Dreadicators can explode on command.",
+      "Trinkets can be upgraded using scrap in the inventory by standing near a Weapon Remantler.",
+      "Resetting skills has no cooldown."
+    ];
+    var BACKGROUNDS = "assets/backgrounds/nevermore/loadingscreens/";
+    var BACKGROUND_TYPE = ".jpg";
+    var MAP_ICONS = "assets/backgrounds/nevermore/mapicons/";
+  </script>
+  <script src="assets/js/loading.js"></script>
+</body>
+</html>
