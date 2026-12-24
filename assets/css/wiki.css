@@ -211,6 +211,8 @@ h1 span:nth-child(3) { font-size: .6em; }
   width: calc(256 * var(--unit));
   height: calc(256 * var(--unit));
   background: rgba(0, 0, 0, .5);
+  border-radius: calc(8 * var(--unit));
+  overflow: hidden;
   transform: translate(-50%, -50%);
 }
 
